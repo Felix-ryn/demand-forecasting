@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML Models
+*.pkl
+*.joblib
+catboost_info/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Environment
+.env
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
